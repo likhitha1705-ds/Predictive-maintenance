@@ -151,15 +151,7 @@ PREDICTIVE_MAINTENANCE_FINAL_3150.xlsx
 
 ---
 
-## Email Configuration
 
-Pre-configured with:
-- **Sender:** predictivemaintenance01@gmail.com
-- **SMTP:** smtp.gmail.com:587 (TLS)
-- **Recipients:** pratheekshagajendra@gmail.com, adithidatta16@gmail.com
-- **Cooldown:** 10 minutes between repeat alerts
-
-To update: Go to **Email Settings** page and click **Save Settings**.
 
 ---
 
